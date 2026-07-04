@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zenless Zone Zero | Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="site-bg">
+    <header>
+      <nav class="navbar navbar-expand-lg site-nav fixed-top" aria-label="Main navigation">
+        <div class="container-fluid px-4">
+          <a class="navbar-brand zzz-brand" href="index.html">ZZZ</a>
+          <button class="navbar-toggler bg-warning" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+              <li class="nav-item"><a class="nav-link" href="gameplay.html">Gameplay</a></li>
+              <li class="nav-item"><a class="nav-link active" href="about.html">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="official-page-section gallery-section" aria-labelledby="galleryTitle">
+        <div class="container-fluid px-4 px-xl-5">
+          <div class="section-kicker">Gallery</div>
+          <div class="row g-4 align-items-end">
+            <article class="col-lg-5">
+              <h1 id="galleryTitle" class="official-heading">Official Media Gallery</h1>
+              <p class="official-copy">This page reuses the official images and motion assets fetched for the other pages.</p>
+              <div class="btn-group flex-wrap" role="group" aria-label="Gallery filters">
+                <button type="button" class="btn btn-zzz gallery-filter" data-filter="all">All</button>
+                <button type="button" class="btn btn-outline-zzz gallery-filter" data-filter="hero">Hero</button>
+                <button type="button" class="btn btn-outline-zzz gallery-filter" data-filter="feature">Features</button>
+                <button type="button" class="btn btn-outline-zzz gallery-filter" data-filter="motion">Motion</button>
+              </div>
+            </article>
+            <aside class="col-lg-7">
+              <div id="galleryCarousel" class="carousel slide official-carousel" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <article class="carousel-item active">
+                    <img src="assets/img/official-gallery-1.png" class="d-block w-100" alt="Official Zenless Zone Zero home artwork">
+                  </article>
+                  <article class="carousel-item">
+                    <img src="assets/img/zzz-rewards-bg.png" class="d-block w-100" alt="Official Zenless rewards section background">
+                  </article>
+                  <article class="carousel-item">
+                    <video src="assets/video/official-motion.mp4" class="d-block w-100" autoplay muted loop playsinline controls aria-label="Official Zenless motion media"></video>
+                  </article>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+
+          <section class="gallery-grid mt-5" aria-label="Filtered official media">
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/official-gallery-1.png" alt="Official Zenless Zone Zero home artwork">
+            </article>
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/official-gallery-2.png" alt="Official Zenless Zone Zero character artwork">
+            </article>
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/official-hero.jpg" alt="Official Zenless Zone Zero promotional artwork">
+            </article>
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/zzz-rewards-bg.png" alt="Official version rewards section background">
+            </article>
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/zzz-new-bg.png" alt="Official all-new content section background">
+            </article>
+            <article class="gallery-item" data-kind="hero">
+              <img src="assets/img/zzz-cha-title.png" alt="Official character section background">
+            </article>
+            <article class="gallery-item" data-kind="feature">
+              <img src="assets/img/feature-encounters.png" alt="Official game feature screenshot">
+            </article>
+            <article class="gallery-item" data-kind="feature">
+              <img src="assets/img/feature-music.png" alt="Official game feature screenshot">
+            </article>
+            <article class="gallery-item" data-kind="feature">
+              <img src="assets/img/feature-squad.png" alt="Official game feature screenshot">
+            </article>
+            <article class="gallery-item" data-kind="feature">
+              <img src="assets/img/feature-identities.png" alt="Official game feature screenshot">
+            </article>
+            <article class="gallery-item" data-kind="motion">
+              <img src="assets/img/official-animation-1.gif" alt="Official Zenless animated media">
+            </article>
+            <article class="gallery-item" data-kind="motion">
+              <img src="assets/img/official-animation-2.gif" alt="Official Zenless animated media">
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4">
+      <div class="container-fluid px-4">
+        <p class="mb-1"><strong>Student fan project.</strong> Zenless Zone Zero and official media belong to HoYoverse/miHoYo.</p>
+        <p class="mb-0">Media sources are documented in <code>assets/media-sources.txt</code>.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

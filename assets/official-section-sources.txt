@@ -1,0 +1,57 @@
+assets/img/zzz-rewards-bg.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/04225ca846616f72a6649f200b7fd905_8058726672160909994.png
+
+assets/img/zzz-rewards-title.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/03/2d47260b2b1175922ed7a215c1f3b93a_5930341394340926966.png
+
+assets/img/zzz-rewards-panel.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/076cdabcd19a5ccf38a0cf044c73b048_5993725151293340093.png
+
+assets/img/zzz-reward-item-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/30bc1cf6b9c690c22368882ff0a9c5c5_7428020175548487730.png
+
+assets/img/zzz-reward-item-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/4e48073a03a4b7769611a5a31b6d9838_6486063889847761813.png
+
+assets/img/zzz-reward-item-3.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/34a5dc194aa0abf5bad8c663d5dfbe47_2334675394946557792.png
+
+assets/img/zzz-reward-item-4.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/29101334accbc3d980e9e9fb8fd24c05_508616257292820118.png
+
+assets/img/zzz-new-bg.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/888ff35243e16ecb782c34b9b2fa298e_3348439353569683341.png
+
+assets/img/zzz-new-title.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/03/bd0f49d736036c44a10c9f696e813108_7149795241229835954.png
+
+assets/img/zzz-new-card-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/57d4a77c2012eb86a507507a8fd43592_2596834480834698359.png
+
+assets/img/zzz-new-card-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/c191b11376972f6dfc9b16a116a9e988_2034055192702429770.png
+
+assets/img/zzz-new-card-3.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/a6d4d00ac462b2730f1ba5c01ae136e4_3710128287513130042.png
+
+assets/img/zzz-new-card-4.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/a4a0362d19cae8e2c97ec4022ce10641_971656202166728530.png
+
+assets/img/zzz-cha-bg.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/848451096d6bab1c7f1d5d70aefd3f84_4989961523289943391.png
+
+assets/img/zzz-cha-title.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/e0324503f341761e7895e4d3bbdcee2d_7131398264212390786.png
+
+assets/img/zzz-cha-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/55e97eeaf64f874284d1a80a417dd3e3_8450544762145413876.png
+
+assets/img/zzz-cha-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/11/b13a583ba9c7c02014bc2c362fa7f4a8_624767092956830548.png
+
+assets/img/zzz-feature-bg.jpg
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2025/02/12/a51736b15515d5861231a0b52fab1f58_7321313769825764569.jpg
+
+assets/img/zzz-feature-title.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2025/07/02/314e998002133eb5b011c78d928998cc_9072615415212801880.png
+

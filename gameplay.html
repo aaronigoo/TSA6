@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zenless Zone Zero | Gameplay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="site-bg">
+    <header>
+      <nav class="navbar navbar-expand-lg site-nav fixed-top" aria-label="Main navigation">
+        <div class="container-fluid px-4">
+          <a class="navbar-brand zzz-brand" href="index.html">ZZZ</a>
+          <button class="navbar-toggler bg-warning" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+              <li class="nav-item"><a class="nav-link active" href="gameplay.html">Gameplay</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="official-features" id="features" aria-labelledby="featuresTitle">
+        <div class="container-fluid px-4 px-xl-5">
+          <div class="quick-icon-bar" aria-label="Feature quick actions">
+            <a class="quick-link return-link" href="index.html" aria-label="Return to home">Return to New Eridu</a>
+            <button class="quick-link icon-button" type="button" data-feature-action="play" aria-label="Play or pause automatic feature rotation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+            </button>
+            <a class="quick-link icon-button" href="characters.html" aria-label="Open characters">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+            </a>
+            <a class="quick-link icon-button" href="about.html" aria-label="Open gallery">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 3 5"></path></svg>
+            </a>
+            <a class="quick-link icon-button" href="index.html" aria-label="Open home">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"></path><path d="M5 10v10h14V10"></path></svg>
+            </a>
+          </div>
+
+          <div class="feature-stage">
+            <article class="feature-copy">
+              <p class="feature-label">Game Features</p>
+              <h1 id="featuresTitle">FEATURES</h1>
+              <h2 data-feature-title>Surprise Encounters With Various Factions</h2>
+              <p data-feature-description>Move through New Eridu and run into different factions, commissions, and unexpected Hollow-related situations.</p>
+            </article>
+
+            <article class="feature-device" aria-live="polite">
+              <div class="feature-screen">
+                <img data-feature-image src="assets/img/feature-encounters.png" alt="Official Zenless Zone Zero New Eridu feature screenshot">
+                <video data-feature-video src="assets/video/official-motion.mp4" muted loop playsinline controls aria-label="Official Zenless Zone Zero feature video"></video>
+              </div>
+              <div class="feature-device-footer">
+                <div class="feature-progress" aria-hidden="true">
+                  <span class="active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="feature-controls">
+                  <button type="button" data-feature-prev aria-label="Previous feature">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"></path></svg>
+                  </button>
+                  <button type="button" data-feature-next aria-label="Next feature">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <aside class="feature-side-nav" aria-label="Feature slide navigation">
+              <div class="feature-dots" data-feature-dots></div>
+              <p>Game Features</p>
+              <div class="feature-scroll-mark" aria-hidden="true"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4">
+      <div class="container-fluid px-4">
+        <p class="mb-1"><strong>Student fan project.</strong> Zenless Zone Zero and official media belong to HoYoverse/miHoYo.</p>
+        <p class="mb-0">Media sources are documented in <code>assets/media-sources.txt</code>.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

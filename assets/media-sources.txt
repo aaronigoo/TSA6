@@ -1,0 +1,79 @@
+Zenless Zone Zero media sources
+
+This project is a student fan website. Zenless Zone Zero and the official media belong to HoYoverse/miHoYo.
+
+Primary official reference:
+https://zenless.hoyoverse.com/en-us/
+
+Saved official HTML reference:
+/Users/albayale/Downloads/Zenless Zone Zero Official Website - Version 3.0 "A Sleepwalker's Confession" Is Now Live!.html
+
+Downloaded media:
+
+assets/img/official-hero.jpg
+Source: https://fastcdn.hoyoverse.com/mi18n/nap_global/m20260529hy2gcmc54w/upload/eb821f149a7ca7ad80f28d67ed70467e_2476568463776288647.jpg
+
+assets/img/official-gallery-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/1a7d618fc0d658b0da027fa08649f0fc_2864694526872988877.png
+
+assets/img/official-gallery-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/11/7ce52d84c481ba371e2e99f421d8e91b_8292196715997355725.png
+
+assets/img/official-gallery-3.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/404090a9c89a1be0c5296b07d80468ee_8221309884651683811.png
+Note: Downloaded for source review but not used in the pages because it is a small UI fragment.
+
+assets/img/official-gallery-4.jpg
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2025/02/25/9cc3f6d1c82043611e7f3ce2c8b73f60_8993919888598876245.jpg
+
+assets/img/official-animation-1.gif
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/11/460adf2b3e94a1071a07f40f18118a7c_4919176245670350207.gif
+
+assets/img/official-animation-2.gif
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/11/91c718b917a9cb9273cc2aee3df7113f_5558730767966538892.gif
+
+assets/video/official-motion.mp4
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/09/d8624b6de803b32947dc0e29caedf99b_8564789845969567370.mp4
+
+assets/img/feature-encounters.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/cd8608fb052aaece723d9b2e2e8b4431_8970135337551008504.png
+
+assets/img/feature-music.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/17a9599d4b927841444b8718c77ef524_5959399030297105464.png
+
+assets/img/feature-squad.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/136d0d4d55610d614d4156d3e2b53c93_3188443893475478589.png
+
+assets/img/feature-identities.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/06/01/51cc2ff4a440a07c8f06acda3df654e0_8943986005090584790.png
+
+assets/img/official-content-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/270bc21af59a9085232671b5a0fd97db_2597053170961935723.png
+
+assets/img/official-content-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/5b8a67495e00bc9adebb9541c6770f7a_4347981186456172890.png
+
+assets/img/official-content-3.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/ef5029f0cbe9d2820b99807689eacc98_8721201664152073074.png
+
+assets/img/official-content-4.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/f8c2b4dd35231b3799baa01d5b3fdcb4_9145735915528765598.png
+
+assets/img/official-content-5.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/c50f3cd5a999bec2d6364306ecbd1cae_659979638477643741.png
+
+assets/img/official-content-6.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/ed0bfcc70ae552eb017e0e09598bb0d4_3425119988685695631.png
+
+assets/img/official-character-1.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/8f46c459650768740de34d2d4e2e7496_5288007038605543062.png
+
+assets/img/official-character-2.png
+Source: https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_I5m4Tfpfo5/resource/puzzle/2026/05/29/2ae919f9567342f915e00edc20ebf563_7213140032262820190.png
+
+Additional official section-layer assets:
+See assets/official-section-sources.txt for the official Zenless website CDN URLs used for the 1:1-style homepage, version rewards, all-new content, characters, and gameplay section layers.
+
+Information sources checked:
+Official site: https://zenless.hoyoverse.com/en-us/
+General release/platform/genre fact check: https://en.wikipedia.org/wiki/Zenless_Zone_Zero
